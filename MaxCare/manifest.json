@@ -1,11 +1,11 @@
 ﻿{
     "appName":  "MaxCare",
     "channel":  "stable",
-    "latestVersion":  "26.12.25",
-    "releaseDate":  "2026-12-25",
-    "packageFileName":  "MaxCare_26.12.25.qtpkg",
-    "packageUrl":  "https://raw.githubusercontent.com/quangthu2007dt/QT_Cap_nhat/main/MaxCare/releases/26.12.25/MaxCare_26.12.25.qtpkg",
+    "latestVersion":  "26.12.26",
+    "releaseDate":  "2026-12-26",
+    "packageFileName":  "MaxCare_26.12.26.qtpkg",
+    "packageUrl":  "https://raw.githubusercontent.com/quangthu2007dt/QT_Cap_nhat/main/MaxCare/releases/26.12.26/MaxCare_26.12.26.qtpkg",
     "packageFormat":  "qtpkg",
-    "packageSha256":  "ec5e93d7e070bda3a42fbd7f6e0eda71971d8aa8026f16029bc04f9ffc19a874",
-    "notes":  "Phát hành MaxCare 26.12.25. Gói cập nhật có mật khẩu giải nén."
+    "packageSha256":  "4118ba68a844b5c7008bcc21fb0b9c6135b38591c9c7c31900f1c35b2dec02d9",
+    "notes":  "Phát hành MaxCare 26.12.26. Gói cập nhật có mật khẩu giải nén."
 }
